@@ -1,6 +1,6 @@
 # API de Gerenciamento de Cursos
 
-Este é um projeto de estudo que implementa uma API REST para gerenciamento de cursos e seus módulos utilizando Node.js, Express e Knex como query builder.
+Este é um projeto de estudo que implementa uma API REST para gerenciamento de cursos e seus módulos. O projeto utiliza Node.js com TypeScript e Knex como query builder para demonstrar boas práticas de desenvolvimento backend.
 
 ## 🚀 Tecnologias
 
